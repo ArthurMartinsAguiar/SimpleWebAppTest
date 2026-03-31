@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Contas - Fluxo de Caixa</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <main>
+        <section id="input-session">
+            <input type="number" id="value_input" placeholder="Valor (Ex: 100.00)" step="0.01">
+            <input type="text" id="description_input" placeholder="Descrição (Ex: Aluguel)">
+            <input type="text" id="category_input" placeholder="Categoria (Ex: Moradia)">
+            <input type="text" id="nature_input" placeholder="Natureza (credit / debit)">
+            <button id="sendButton">Enviar</button>
+        </section>
+
+        <section id="dashboard">
+            <p id="p1" style="color: gray; font-size: 0.8rem;"></p>
+            
+            <h1>ATIVOS: <span id="ativos">0</span></h1>
+            <h1>PASSIVOS: <span id="passivos">0</span></h1>
+        </section>
+
+        <hr>
+
+        <section id="history">
+            <h3>Histórico de Lançamentos</h3>
+            <ul id="accountsEntriesList">
+                </ul>
+        </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
